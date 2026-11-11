@@ -1,5 +1,7 @@
 # Python Tic Tac Toe
 
+> **Status: learning archive.** Historical Python learning exercise, created before my vocational retraining in software development. Development has ended; the original implementation and its known limitations are preserved.
+
 A first Python learning project developed as a bootcamp milestone exercise.
 
 It explores a two-player Tic Tac Toe game through functions, board state and interactive input. This is an early version with known game-logic and input-handling issues.
